@@ -1,0 +1,789 @@
+Datatype Assignment
+====================
+
+1. Identify the datatype
+Create variables for the following values and identify their datatype:
+- 25
+- "JavaScript"
+- true
+- undefined
+- null
+- 123.45
+- 12345678901234567890n
+- Symbol("id")
+Task: Print both the value and its datatype.
+
+2. Create Variables of Different Datatypes
+Create one variable for each of the following datatypes:
+- String
+- Number
+- Boolean
+- Undefined
+- Null
+- BigInt
+- Symbol
+- Object
+Print all variables
+
+3. Predict the Output
+Without running the code, predict the output:
+console.log(typeof 100); ->number
+console.log(typeof "100");->string
+console.log(typeof true);->boolean
+console.log(typeof undefined);-->undefined
+console.log(typeof null);-->object
+console.log(typeof 100n);-->bigInt
+
+Then execute the program and compare your answers.
+
+4. Student Information
+Create variables to store:
+- Student name
+- Student age
+- Student percentage
+- Whether the student has completed the course
+- Student's grade
+Use appropriate JavaScript datatypes.
+
+5.Create two variables:
+let userName;
+let userEmail = null;
+Print both values and their datatypes.
+Then answer:
+1. What is the difference between undefined and null?
+2. What does typeof userName return?
+3. What does typeof userEmail return?
+4. Why is typeof null considered unusual in JavaScript?
+----------------------------------------------------------
+Assignments On Operators
+=============================
+Guess the output?
+---------------------
+1.console.log(1 + "2" + 3);
+2.console.log(1 + 2 + "3");
+3.console.log("5" * true);
+4.console.log(10 > 5 > 1);
+5.let a = 2;
+    let b = a++ + ++a;
+    console.log(a, b);
+
+6.let a = 3;
+console.log(a++ + a++ + ++a);
+
+7.console.log(5 * 2 == "10");
+
+8.
+let x = 1;
+let y = ++x + x++ + x;
+console.log(x, y);
+
+9.console.log(10 > 5 && 20 < 30);
+
+10.console.log(null || undefined || "Playwright");
+
+-----------------------------------------------------------------
+JavaScript Practice: Type Coercion & Explicit Conversion
+===========================================================
+
+Problem 1 — UI Price and Quantity
+A product page returns the following values as strings:
+let price = "500";
+let quantity = "3";
+Calculate the total price.
+
+Expected Output:
+1500
+
+Problem 2 — UI Price + Tax
+The UI returns:
+let price = "1000";
+let tax = "200";
+Calculate the final price.
+
+Expected Output:
+1200
+
+Problem 3 — Understand + Coercion
+Consider:
+let actual = "100";
+let expected = 20;
+What will be the output of:
+console.log(actual + expected);
+
+Problem 4 — Understand - Coercion
+Consider:
+let actual = "100";
+let expected = 20;
+What will be the output of:
+console.log(actual - expected);
+
+Problem 5 — UI Value and Assertion
+A UI displays:
+100
+The automation code receives it as:
+let actualPrice = "100";
+let expectedPrice = 100;
+Check the result of:
+console.log(actualPrice == expectedPrice);
+console.log(actualPrice === expectedPrice);
+
+Problem 6 — Fix the Assertion
+The following automation code is failing:
+let actualPrice = "500";
+let expectedPrice = 500;
+console.log(actualPrice === expectedPrice);
+
+Modify the code so that the assertion gives:
+true
+
+Problem 7 — Environment Variable
+An automation framework reads the timeout from an environment variable:
+let timeout = "30000";
+Convert it into a number and print:
+The value
+Its data type
+
+Expected Output:
+30000
+number
+
+Problem 8 — Order ID
+An API returns:
+let orderId = 12345;
+Convert the order ID into a string and create:
+ORDER-12345
+
+Problem 9 — Boolean API Value
+An API returns:
+let status = "true";
+Convert this value into an actual Boolean.
+
+Expected Output:
+true
+boolean
+
+Problem 10 — Input Field Value
+A Playwright test retrieves a quantity from an input field:
+let quantity = "5";
+The expected quantity is:
+let expectedQuantity = 5;
+
+Problem 11 — Calculate Cart Total
+An e-commerce application provides:
+let price = "799";
+let quantity = "2";
+let discount = "100";
+Calculate:
+(price × quantity) - discount
+
+Expected Output:
+1498
+
+Conditional Satements Program
+=================================
+Assignment1: 
+Problem: 
+Write a JavaScript program to check whether a number is even or odd. 
+
+Assignment2: 
+Problem: 
+Print the day of the week based on number (1–7). 
+What you will use here? If-else or switch case? 
+
+Assignment 3: 
+Problem: Write .js script that evaluates a test case result based on HTTP 
+response status code the program should use Nester if..else statements to 
+determine result message.  
+Instructions:  
+1.create a new file named testResult.js Inside the file declare variable to store 
+status code Let responseCode=200;  
+2.use if else Nested statements to evaluate response code and print status 
+message  
+3.Use the following logic for result evaluation: I 
+f response Code is 100-199→print: Informational  
+If response Code is 200-299→print: successful  
+If response Code is 300-399→print: Redirectional  
+If response Code is 400-499 →print: Client Error 
+If response Code is 500-599→print: Server Error For any other code →print 
+Unkown Status code  
+4.Run script using node testResult.js  
+
+Assignment 4
+Problem:  Write a script that suggests what clothing to wear based on the 
+current temperature The program should use if...else or if...else if statements to 
+determine the suggestion.  
+Instructions: 1. Create a new file named weather.js. Inside the file, declare a 
+variable to store the temperature,  
+for example: let temperature = 28;  
+2. Use if...else or if...else if statements to decide and print the clothing 
+suggestion based on the temperature 
+3. Use the following logic for clothing suggestion:  
+If temperature is above 35°C Print: wear light cotton clothes  
+◦ If temperature is between 20°C and 35°C Pint: Normal casual wear  
+○ If temperature is between 10°C and 19°C Print: Wear a jacket  
+○ If temperature is below 10°C Print: stay indoors, it's too cold! Run the script 
+using: node weather.js  
+Test Cases to Try: • temperature = 40 • temperature = 28 . temperature- 15  
+
+Assignment5:  
+Problem: Create a Javascript that checks whether the given username and 
+password match the predefined login credentials using simple variables 
+Instructions:  
+1. Greate a new file named login.js.  
+2. Inside the file, do the following: Declare two variables for user input: let 
+enteredUsername = "Priyanka"; // Keep changing  
+let enteredPassword = "Nigade":;//Keep changing (Change "some _ value" to 
+simulate different test cases.)  
+Declare two predefined credentials:  
+const correctusername = "admin@emalil.com",  
+const correctPassword = "admin@123";  
+3. Use an if...else statement to compare: If both enteredusername and 
+enteredPassword match the correct credentials, print: Login Successful 
+Otherwise, print: Invalid credentials Run the script using: node login.js
+
+===============================================================
+Loop Assignments
+========================
+1.Prime Number
+Problem Statement:
+Write a JavaScript program to check whether a given number is prime or not using a loop.
+
+2.Print Even Numbers
+Problem Statement:
+Write a JavaScript program to print all even numbers between 1 and 50 using a loop.
+
+3.Multiplication Table
+Problem Statement:
+Write a JavaScript program that accepts a number and prints its multiplication table from 1 to 10.
+
+4.Factorial Number
+Problem Statement:
+Write a JavaScript program to calculate the factorial of a given positive integer using a loop.
+
+5.Count Digits
+Problem Statement:
+Write a JavaScript program to count the total number of digits present in a given number using a loop.
+
+6.Stop the Loop at a Specific Number
+Problem Statement:
+Write a JavaScript program to print numbers from 1 to 20. Use the break statement to terminate the loop when the number reaches 10.
+
+7.Skip Even Numbers
+Problem Statement:
+Write a JavaScript program to print numbers from 1 to 20, but skip all even numbers using the continue statement.
+
+8.Print a 5 × 5 Star Pattern
+Problem Statement:
+Write a JavaScript program using nested loops to print a square containing 5 rows and 5 columns of stars.
+*****
+*****
+*****
+*****
+*****
+
+9.Decreasing Star Pattern
+Problem Statement:
+Write a JavaScript program using nested loops to print the following pattern:
+
+*****
+****
+***
+**
+*
+
+===========================================
+Array Scenario Based Questions
+===================================
+Scenario-Based JavaScript Array Questions 
+
+1. Employee Management System 
+Scenario: 
+A company stores employee names in an array. 
+Question: 
+Declare an array with employee names "Rahul", "Priya", "Amit" and 
+perform the following operations: 
+1. Add "Sneha" to the employee list  
+2. Remove the last employee from the list  
+3. Add "Manager" at the beginning of the list  
+4. Remove the first employee from the list 
+
+2. Shopping Cart Application 
+Scenario: 
+An e-commerce website manages products in a shopping cart. 
+Question: 
+Declare an array with "Mobile", "Laptop", "Mouse" and: 
+1. Add "Keyboard" to the cart  
+2. Display all products in reverse order  
+3. Convert all cart items into a single string separated by " | "  
+
+3. Browser Tabs Automation 
+Scenario: 
+A browser automation framework tracks currently opened tabs. 
+Question: 
+Declare an array with "Google", "YouTube", "ChatGPT" and: 
+1. Close the last opened tab  
+2. Add "GitHub" as the first tab  
+3. Display tabs in reverse order  
+
+4. Food Delivery Orders 
+Scenario: 
+A food delivery application maintains current orders. 
+Question: 
+Declare an array with "Pizza", "Burger", "Pasta" and: 
+1. Add "Sandwich" to the orders  
+2. Remove the first order  
+3. Display all orders as a comma-separated string  
+
+5. Student Attendance System 
+Scenario: 
+A school application maintains student attendance. 
+Question: 
+Declare an array with "Ankit", "Riya", "Karan" and: 
+1. Add "Neha" at the beginning  
+2. Remove the last student from the list  
+3. Create a separate copy of the attendance list 
+
+6. QA Test Case Management 
+Scenario: 
+A QA engineer stores executed test cases. 
+Question: 
+Declare an array with "LoginTest", "PaymentTest", "SearchTest" and: 
+1. Create another copy of the same array  
+2. Extract only the first 2 test cases  
+3. Display test cases in reverse order  
+
+7. Movie Recommendation App 
+Scenario: 
+A movie application stores recommended movies. 
+Question: 
+Declare an array with "Inception", "Avatar", "Titanic" and: 
+1. Add "Interstellar" to the movie list  
+2. Replace "Titanic" with "Jawan"  
+3. Convert all movie names into a single string separated by "-"  
+
+8. Product Inventory Management 
+Scenario: 
+An admin manages product inventory. 
+Question: 
+Declare an array with "Mobile", "Laptop", "Tablet", "Camera" and: 
+1. Remove "Tablet" from inventory  
+2. Add "Smart Watch" after "Laptop"  
+3. Create a duplicate copy of updated inventory  
+
+9. Online Course Platform 
+Scenario: 
+An online learning platform stores enrolled courses. 
+Question: 
+Declare an array with "JavaScript", "Playwright", "Cypress" and: 
+1. Remove the first course  
+2. Add "TypeScript" at the beginning  
+3. Extract only the last 2 courses  
+
+10. Music Playlist Application 
+Scenario: 
+A music app stores favorite songs. 
+Question: 
+Declare an array with "Song1", "Song2", "Song3" and: 
+1. Display playlist in reverse order  
+2. Remove the last song  
+3. Add "NewSong" at the beginning  
+4. Convert playlist into a single string  
+
+11. Bug Tracking System 
+Scenario: 
+A software team tracks bugs using arrays. 
+Question: 
+Declare an array with "Bug101", "Bug102", "Bug103" and: 
+1. Add "Bug104"  
+2. Remove "Bug102"  
+3. Create a copy of the bug list  
+
+12. Daily Tasks Planner 
+Scenario: 
+A task planner application stores daily tasks. 
+Question: 
+Declare an array with "Wake Up", "Exercise", "Study" and: 
+1. Add "Meeting" to the task list  
+2. Remove the first task  
+3. Reverse all tasks  
+4. Display all tasks in a single string separated by " -> " 
+
+13. Mobile Contacts List 
+Scenario: 
+A mobile app stores contact names. 
+Question: 
+Declare an array with "Ram", "Shyam", "Mohan" and: 
+1. Add "Sita" at the beginning  
+2. Remove the last contact  
+3. Extract only the first 2 contacts  
+
+14. Sports Team Selection 
+Scenario: 
+A coach manages selected players. 
+Question: 
+Declare an array with "Virat", "Rohit", "Gill" and: 
+1. Add "Hardik" to the team  
+2. Replace "Gill" with "KL Rahul"  
+3. Display players in reverse order  
+
+15. Real-Time Automation Framework Scenario 
+Scenario: 
+An automation framework stores failed test names. 
+Question: 
+Declare an array with "LoginFail", "CheckoutFail", "SearchFail" and: 
+1. Add "ProfileFail"  
+2. Remove the first failed test  
+3. Create another copy of the failed tests array  
+4. Extract only the first 2 failed tests  
+5. Replace "CheckoutFail" with "PaymentFail"  
+6. Convert all failures into a single comma-separated string
+
+String Assignments
+=======================
+Assignment1: 
+Problem: 
+Count the number of words in a sentence. 
+Input: “I am learning javascript” 
+Output: 4 
+
+Assignment2: 
+Problem: 
+Remove duplicate characters from a string. 
+Input: “Programming” 
+Output:Progamin 
+
+Assignment3: 
+Problem: 
+Capitalize the first letter of a string. 
+Input: “javascript” 
+Output: “Javascript” 
+
+Assignment4: 
+Problem: 
+Remove all spaces from a string. 
+Input: “Welcome to learn playwright” 
+Output:”Welcometolearnplaywright” 
+
+Assignment5: 
+Problem: 
+Find the number of characters in a string with and without using length. 
+
+Assignment6: 
+Problem: 
+Count the number of vowels in a string. 
+Input:”Javascript” 
+Output: 3
+
+Assignment7: 
+Problem: 
+Reverse a string with & without using the built-in reverse() method.
+Hint: Through array you can apply reverse()
+==============================================================
+Assignments on Object
+============================
+Program 1. Student Object 
+Create a student object with the following properties: 
+• id  
+• name  
+• age  
+• course  
+• marks  
+Perform the following: 
+1. Print the complete object.  
+2. Print the student's name.  
+3. Print the student's marks.  
+4. Change the student's course.  
+5. Update the student's marks.  
+6. Add a new property city.  
+7. Delete the age property.  
+
+Program 2. Employee Object 
+Create an employee object containing: 
+id 
+name 
+department 
+designation 
+salary 
+Perform: 
+1. Access each property using dot notation.  
+2. Access each property using bracket notation.  
+3. Update the salary.  
+4. Add a location property.  
+5. Delete the designation property. 
+
+program 3.Create a testData object containing: 
+username 
+password 
+browser 
+environment 
+timeout 
+Use Object.keys() to: 
+1. Get all property names.  
+2. Count the number of properties.  
+3. Check whether username exists. 
+
+Program 4.Create an object containing test configuration: 
+browser: "chromium" 
+headless: true 
+timeout: 30000 
+retries: 2 
+Use Object.values() to: 
+1. Display all values.  
+2. Check whether "chromium" exists.  
+3. Count the number of configuration values. 
+
+Program 5.Create a user object: 
+username 
+role 
+department 
+experience 
+Use Object.entries() to print: 
+username : standard_user 
+role : tester 
+department : QA 
+experience : 5 
+
+Program 6.Create: 
+const user = { 
+name: "John", 
+role: "Tester", 
+city: "Pune" 
+}; 
+Create a new object that: 
+• Contains all properties of user.  
+• Changes role to "Automation Engineer".  
+• Adds experience: 5.  
+The original object should remain unchanged. 
+
+Program 7.Playwright Configuration Object 
+Create a configuration object: 
+browser 
+baseURL 
+headless 
+timeout 
+retries 
+Example: 
+{ 
+} 
+browser: "chromium", 
+baseURL: "https://example.com", 
+headless: true, 
+timeout: 30000, 
+retries: 2 
+Perform: 
+1. Print all configuration values.  
+2. Change the browser.  
+3. Change the timeout.  
+4. Add screenshot: "only-on-failure".  
+5. Check whether retries exists.  
+6. Create a copy with a different baseURL.  
+
+=============================================================
+Assignments On Class
+======================
+JavaScript Class Problem Statements 
+Program 1: Create a Student Class 
+Problem Statement: 
+Create a Student class with properties name, age, and course. Create 
+two objects and display their details. 
+
+Program 2: Bank Account Class 
+Problem Statement: 
+Create a BankAccount class with the following: 
+• accountHolder  
+• balance  
+• deposit()  
+• withdraw()  
+• checkBalance() 
+
+Program 3: Employee Class 
+Problem Statement: 
+Create an Employee class with name, salary, and 
+department. Create a method that calculates a 10% bonus and 
+displays the total salary. 
+============================================
+Assignments On function 
+1. Calculate Test Score 
+Create a function calculateScore() that accepts three marks 
+and returns the total score. 
+Requirements: 
+• Accept three numbers as parameters.  
+• Calculate the total.  
+• Return the result.  
+• Call the function and print the result. 
+
+2.Check Test Status 
+Create a function checkTestStatus() that accepts a test score. 
+Rules: 
+• Score >= 40 → "PASS"  
+• Score < 40 → "FAIL" 
+
+3.Validate Username 
+Create a function validateUsername(username). 
+Rules: 
+• Username must not be empty.  
+• Username must contain at least 5 characters.  
+• Return true if valid.  
+• Return false otherwise. 
+
+4.Validate Login Credentials 
+Problem Statement: 
+Create a JavaScript function validateLogin() that accepts a 
+username and password. The function should validate the 
+credentials and return whether the login is successful or 
+unsuccessful. 
+Requirements: 
+• Accept username and password as parameters.  
+• Consider "admin" as the valid username.  
+• Consider "admin123" as the valid password.  
+• Return "Login Successful" when both are correct.  
+• Otherwise, return "Invalid Username or Password". 
+
+5.Validate Password 
+Problem Statement: 
+Create a function validatePassword() that accepts a 
+password and validates it based on the following 
+conditions: 
+• Password must contain at least 8 characters.  
+• Password must not be empty.  
+• Password must contain at least one number.  
+The function should return true if the password is valid; 
+otherwise, return false. 
+
+6.Browser Test Using Callback 
+Problem Statement: 
+Create a function runBrowserTest() that accepts a browser 
+name and a callback function. 
+The function should simulate executing a test on the 
+specified browser and pass the browser name and test 
+result to the callback. 
+Requirements: 
+• Accept browser and callback.  
+• Execute the test for the specified browser.  
+• Pass the browser name and test result to the callback.  
+• Display the result. 
+
+7.Display Browser Names Using forEach() 
+Problem Statement: 
+Create an array containing the following browser names: 
+Chromium 
+Firefox 
+WebKit 
+Use the forEach() method to display: 
+Executing test on Chromium 
+Executing test on Firefox 
+Executing test on WebKit 
+Requirements: 
+• Use forEach().  
+• Pass a callback function to forEach().  
+• Do not use a traditional for loop. 
+
+8.Calculate Final Prices Using map() 
+Problem Statement: 
+Create an array containing product prices: 
+1000, 2000, 3000, 4000 
+Use the map() method with a callback function to calculate 
+the price after adding 18% GST. 
+The function should return a new array containing the 
+updated prices. 
+Expected Output: 
+[1180, 2360, 3540, 4720] 
+
+9.Filter Failed Test Cases 
+Problem Statement: 
+Create an array of test case objects containing the test 
+name and test status. 
+Example: 
+[  
+{ name: "Login Test", status: "PASS" }, 
+{ name: "Search Test", status: "FAIL" }, 
+{ name: "Checkout Test", status: "PASS" }, 
+{ name: "Payment Test", status: "FAIL" } 
+] 
+Use the filter() method with a callback function to return 
+only the failed test cases.
+
+Assignments On Encapsulation
+------------------------------
+1. Student Record System  
+Problem Statement:  
+Create a Student class that uses encapsulation to protect its data. The 
+class should have the following  
+private fields:  
+• name (String)  
+• rollNumber (int)  
+• grade (char)  
+Provide appropriate getter and setter methods to access and modify 
+the values. Also, create method  
+that:  
+• Creates a new student object  
+• Sets the data using setters  
+• Displays the data using getters  
+and test it in separate class 
+
+2. Online Shopping – Product Class 
+Problem Statement 
+Build a JavaScript class Product that stores the following product 
+details: 
+• productId – number 
+• productName – string 
+• price – number 
+• quantityInStock – number 
+Requirements 
+1. All fields must be private using JavaScript private fields (#). 
+2. Provide public getters and setters for all fields. 
+3. Add validation to the setters: 
+o price must be greater than 0. 
+o quantityInStock must be 0 or greater. 
+4. productName should not be empty. 
+5. Create an object of the Product class. 
+6. Use the public setters to set or modify product details. 
+7. Use the public getters to retrieve and display product details. 
+8. Try accessing a private field directly from outside the class and 
+observe what happens. 
+
+Problem 3: Bank Account 
+Create a BankAccount class. 
+Requirements: 
+• Create a private variable #balance.  
+• Create methods:  
+o deposit(amount)  
+o withdraw(amount)  
+o getBalance()  
+• The balance should not be directly accessible from outside the 
+class.  
+• Prevent withdrawal if the amount is greater than the available 
+balance 
+
+Problem 4: Student Marks 
+Create a Student class. 
+Requirements: 
+• Private property: #marks  
+• Method: setMarks(marks)  
+• Method: getMarks()  
+• Marks must be between 0 and 100.  
+• Invalid marks should not be stored.
+
+Assignments on Inheritance
+===================================
+1. Basic Inheritance – Employee
+Question
+Create a Person class with a name property and a displayName() method.
+Create an Employee class that extends Person and adds an employeeId.
+Display the employee's name and ID.
+
+2. super to Call Parent Method
+Question
+Create a Vehicle class with a start() method.
+Create a Car class that extends Vehicle.
+Override the start() method in Car, but also call the parent start() method using super.
+
+3. E-Commerce Scenario
+Question
+Create a Product class with:
+- product name
+- price
+- displayProduct() method
+Create an ElectronicProduct class that extends Product and adds:
+- warranty
+Use super() to initialize the parent properties.
