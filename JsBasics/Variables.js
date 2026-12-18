@@ -41,6 +41,11 @@ let id=101;
 let name="Jay";
 */
 
+//function call
+startBrowser();
+//runApp();//ReferenceError: Cannot access 'runApp' before initialization
+//stopBrowser();//ReferenceError: Cannot access 'stopBrowser' before initialization
+
 //rdeclaration is allowed
 var id=101;
 var id='abcd';
@@ -220,15 +225,50 @@ console.log(t1);//100
 
 //let and const are partially hoisted
 
-console.log(t2);//ReferenceError: Cannot access 't2' before initialization
+//console.log(t2);//ReferenceError: Cannot access 't2' before initialization
 let t2=200;
 console.log(t2);//200
 
+//console.log(pi2);//ReferenceError: Cannot access 'pi2' before initialization
+const pi2=3.14;
+console.log(pi2);
+
+
+//function declaration is fully hoisted but Anonymous function +Arrow function is not fully hoisting
+
+function startBrowser()
+{
+    console.log("This is function declaration syntax");
+    
+}
+
+
+let runApp=function()
+{
+console.log("This is Anonymous function");
+
+}
+
+
+let stopBrowser=()=>{
+    console.log("This is Arrow function");
+    
+}
 
 
 
 
 
+
+console.log("------------------");
+
+console.log(undefined+100);//NaN Not anumber
+console.log("Hello"/5);//NaN
+console.log(10/0);//Infinity
+console.log(-90/0);//-Infinity
+console.log(0/7);//0
+
+//Type Coercion(Type casting: on type of data we are converting into other type)
 
 
 
