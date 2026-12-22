@@ -173,6 +173,40 @@ console.log(p11,p22,p33);//Monitor keyboard Mouse
 let [p5]=product.slice(-1);
 console.log(p5);//Harddrive
 
+//Object destructuring variable name and key name must be same
+let customer={
+    cid:1010,
+    fname:'Sarang',
+    lname:'Purohit',
+    address:'Pune',
+    postancode:"411047",
+    phno:76897098,
+    age:26,
+    profile:"QA"
+
+}
+
+
+let {profile,phno}=customer;
+console.log(profile+":"+phno);
+
+
+
+function placeOrder({fname,phno,address,cid})
+{
+console.log("Order placed for customer:"+fname);
+console.log(phno,address,cid);
+}
+
+//call
+placeOrder(customer);
+
+
+
+
+
+
+
 
 
 
