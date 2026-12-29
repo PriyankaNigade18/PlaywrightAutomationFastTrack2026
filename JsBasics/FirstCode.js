@@ -12,3 +12,7 @@ console.log("Message")
 console.log("Hello All!");
 console.log("Welcome to learn Js Basics/Overview");
 
+
+let id=1234;
+id="Jay";
+

@@ -87,7 +87,7 @@ Order is reject/fail---->reject
 
 let placeOrder=new Promise((resolve,reject)=>{
 
-                    let orderStatus=true;
+                    let orderStatus=false;
                     setTimeout(() => {
                         
                         if(orderStatus)
@@ -104,7 +104,100 @@ let placeOrder=new Promise((resolve,reject)=>{
                 //call
            // console.log(placeOrder);//Promise { 'Food is ready!' }
                 
-console.log(placeOrder);//Promise { <pending> }
+//console.log(placeOrder);//Promise { <pending> }
 
 
-//handle the promise you will get result
+//handle the promise you will get result: then() and catch()===>async and await keyword
+
+//setted down
+// placeOrder.then((result)=>{//here result variable name
+// console.log("Result:"+result);
+
+// }).catch((error)=>{//here error is variable name
+
+//     console.log("Error:"+error);
+    
+// })
+
+console.log("----------------");
+
+
+let p1=new Promise((resolve,reject)=>{
+resolve("Promise is succeed!");
+})
+
+// p1.then((res)=>{
+// console.log(res);
+
+// })
+
+//resolve promise
+let p2=Promise.resolve("Promise pass!");
+console.log(p2);//Promise { 'Promise pass!' }
+// p2.then((res)=>{
+// console.log(res);
+
+// })
+
+//reject promise
+//let p3=Promise.reject("Promise Fail!");
+//console.log(p3);
+// p3.catch((err)=>{
+// console.log(err);
+
+// })
+
+console.log("-------------------");
+
+//Function which returns promise
+
+function getTestStatus()
+{
+
+    return new Promise((resolve,reject)=>{
+
+        setTimeout(() => {
+            resolve("Test case pass!")
+        }, 2000);
+
+    })
+}
+
+//console.log(getTestStatus());//Promise { <pending> }
+
+//way1: traditional then().catch()
+
+getTestStatus().then((res)=>{
+console.log(res);
+
+})//Test case pass!
+
+console.log("-------------------");
+
+//way2: async and awit keyword
+/*
+to handle promise we use async function and method which 
+returns promise before that method use await keyword
+
+*/
+
+async function testStatus()
+{
+    //'await' expressions are only allowed within async functions and at the top levels of modules.
+    console.log(await getTestStatus());
+    
+}
+
+
+//call
+testStatus();//Promise { <pending> }
+
+
+
+
+
+
+
+
+
+
